@@ -76,6 +76,11 @@
     border-radius: 5px;
     display: flex;
     justify-content: center;
+    transition: background 1s;
+}
+.anuncio:hover, .anuncios :focus {
+    background-color: rgb(195, 90, 236);
+    border: 1px double lime;
 }
 .imagem{
     width: auto;

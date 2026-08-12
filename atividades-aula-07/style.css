@@ -1,0 +1,22 @@
+@import url("styles/header.css");
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Playwrite+BR+Guides&display=swap');
+
+:root{
+    --font-ubuntu: "Playwrite BR Guides", cursive;
+    --font-segoe: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    --color-light-blue:  rgb(0, 31, 206);
+    --color-beige: rgb(235, 137, 235);
+
+}
+
+
+body{
+    background-color: var(--color-beige);
+    font-family: var(--font-segoe);
+
+}
+.titulo-nome, .info, .listo, .subtitulo{color: rgb(153, 24, 46);}
+.objetivos{ color: rgb(85, 13, 13);}
+.lista{
+    font-weight: 700;
+}
